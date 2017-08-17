@@ -93,3 +93,8 @@ define(['jquery', 'text!tpls/teacherList.html','template'], function ($, teacher
     }
 });
 ```
+#### 3、使用art-template模板引擎和text插件需要注意的问题
+```javascript
+      1)使用text插件的固定格式：text!tpls/teacherList.html
+      text表示的是text模块，!号是固定的写法，tpls/teacherList.html表示的是需要通过text插件加载的HTML页面所在的路径。
+```
