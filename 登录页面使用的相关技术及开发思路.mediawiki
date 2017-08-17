@@ -2,7 +2,7 @@
 + e.preventDefault();阻止事件的默认行为
 + e.stropPropagation();阻止事件冒泡
 
-## 登录功能？
+## 登录功能
 1. bootstrap进行页面布局(使用bootstrap的表单样式，简单快速的进行页面布局)
 2. 要进行表单提交-->异步提交
     注意点：使用ajax的异步提交需要处理submit的默认样式
