@@ -1,3 +1,4 @@
+登录页面使用的相关技术及开发思路
 ## jquery事件回调函数有一个参数：事件对象e
 + e.preventDefault();阻止事件的默认行为
 + e.stropPropagation();阻止事件冒泡
